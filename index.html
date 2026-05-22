@@ -1,7 +1,129 @@
-<!doctype html>
-<html>
-    <head>
-        <title></title>
-    </head>
-    <body></body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uso Responsável da Inteligência Artificia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+        <nav>
+            <div class="logo">IA Responsável</div>
+            <ul>
+                <li><a href="#sobre">O que é?</a></li>
+                <li><a href="#exemplos">Exemplos</a></li>
+                <li><a href="#cuidados">Riscos Éticos</a></li>
+                <li><a href="#seguranca">Guia Seguro</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="modo-escuro-claro">
+            <input type="checkbox" id="ativar-escuro">
+                <label for="ativar-escuro" class="ligar">
+                    <span class="sol">☀️</span>
+                    <span class="lua">🌙</span>
+                </label>
+        </div>
+        <section id="sobre">
+            <article>
+                <h2>O que é Inteligência Artificial?</h2>
+                <p>A Inteligência Artificial (IA) é um campo da ciência da computação dedicado a criar sistemas capazes de realizar tarefas que, tradicionalmente, exigiriam inteligência humana. Isso inclui capacidades como aprendizado, raciocínio, percepção visual, tomada de decisão e tradução de idiomas.</p>
+                <p>Mais do que apenas códigos rígidos, as IAs modernas utilizam <em>Machine Learning</em> (Aprendizado de Máquina) para analisar grandes volumes de dados, identificar padrões e evoluir sozinhas com o tempo.</p>
+                <figure>
+                    <img src="assets/imagem.jpg">
+                    <figcaption>Ilustração abstrata de conexões neurais simulando o processamento de uma Inteligência Artificial.</figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <section id="exemplos">
+            <h2>Exemplos Atuais de Uso de IA</h2>
+            <p>A inteligência artificial já está inserida na nossa rotina de diversas formas. Veja alguns dos principais setores impactados:</p>
+                <div class="grid-exemplos">
+                    <div class="card">
+                        <h3>Chatbots e Assistentes</h3>
+                        <p>Sistemas como ChatGPT e assistentes de voz que compreendem linguagem natural para responder dúvidas e automatizar atendimentos.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Diagnósticos Médicos</h3>
+                        <p>Algoritmos de alta precisão capazes de identificar doenças em exames de imagem (como raio-x e tomografias) mais rápido que métodos tradicionais.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Reconhecimento Facial</h3>
+                        <p>Tecnologia utilizada para segurança pública, autenticação de smartphones e facilitação de transações financeiras.</p>
+                    </div>
+                </div>
+        </section>
+
+        <section id="cuidados">
+            <h2>Riscos e Cuidados Éticos no Uso de IA</h2>
+            <p>O crescimento da inteligência artificial transforma o nosso dia a dia, mas traz grandes desafios. Não podemos ignorar o risco de sistemas injustos, a falta de privacidade na internet e a incerteza sobre o futuro do trabalho. Desenvolver a tecnologia com responsabilidade é um dever de todos.</p>        </section>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Uso Positivo (Benefícios)</th>
+                                <th>Uso Negativo (Riscos / Desafios)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Automação de tarefas repetitivas e aumento de produtividade.</td>
+                                <td>Deslocamento de empregos e necessidade de requalificação profissional.</td>
+                            </tr>
+                            <tr>
+                                <td>Descoberta rápida de novos medicamentos e tratamentos.</td>
+                                <td>Vieses e preconceitos perpetuados por dados históricos incorretos.</td>
+                            </tr>
+                            <tr>
+                                <td>Otimização de sistemas de trânsito e redução de pegada de carbono.</td>
+                                <td>Criação de Deepfakes e disseminação em massa de desinformação.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="seguranca">
+                <h2>Como usar IA de Forma Segura e Responsável</h2>
+                <p>Para garantir que a tecnologia atue como uma força aliada da sociedade, governos e desenvolvedores devem seguir diretrizes rígidas de governança.</p>
+                    <ol>
+                        <li><strong>Transparência:</strong> Os usuários devem saber quando estão interagindo com uma IA e como os seus dados estão sendo processados.</li>
+                        <li><strong>Privacidade e Consentimento:</strong> Proteção rígida de dados pessoais, seguindo leis como a LGPD.</li>
+                        <li><strong>Mitigação de Vieses:</strong> Auditorias constantes nos dados de treino para evitar discriminação de gênero, raça ou classe social.</li>
+                        <li><strong>Supervisão Humana:</strong> Decisões críticas (jurídicas, médicas ou militares) nunca devem ser 100% delegadas às máquinas.</li>
+                    </ol>
+            </section>
+
+            <section id="contato">
+            <h2>Participe do Debate</h2>
+            <p style="text-align: center;">Deixe sua opinião ou sugestão sobre como podemos construir um futuro tecnológico mais justo.</p>
+                <form>
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="seu.email@exemplo.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Sugestão / Opinião:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva aqui o que você pensa sobre a IA responsável..." required></textarea>
+                    </div>
+
+                    <button type="submit">Enviar Mensagem</button>
+                </form>
+            </section>
+
+            <footer>
+                <p>&copy; 2026 - Conscientização sobre IA Responsável. Todos os direitos reservados.</p>
+            </footer>
+    </main>
+</body>
 </html>
